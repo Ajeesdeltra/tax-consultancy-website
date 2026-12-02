@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Income Tax & GST Consultant India | Professional Tax Services</title>
+
+<meta name="description" content="Professional Income Tax Return Filing, GST Registration, GST Returns, Tax Planning and Compliance Services across India.">
+<meta name="keywords" content="Income Tax Filing India, GST Consultant, Tax Consultant Chennai, ITR Filing, GST Registration">
+<meta name="author" content="Tax Consultancy">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8fafc;
+color:#222;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#081c3a;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:26px;
+font-weight:700;
+color:#ffd700;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40');
+background-size:cover;
+background-position:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:#ffd700;
+color:#081c3a;
+font-weight:600;
+cursor:pointer;
+font-size:18px;
+text-decoration:none;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#081c3a;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:16px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#081c3a;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.stat-box{
+background:#081c3a;
+color:white;
+padding:40px;
+border-radius:16px;
+}
+
+.stat-box h2{
+font-size:42px;
+color:#ffd700;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.contact{
+background:#081c3a;
+padding:80px 8%;
+color:white;
+text-align:center;
+}
+
+.contact form{
+max-width:600px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+
+footer{
+background:#041124;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+.hero-content h1{
+font-size:38px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">TaxPro India</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>India's Trusted Tax & GST Consultancy</h1>
+<p>Income Tax | GST | Business Registration | Tax Planning</p>
+
+<a href="#contact" class="btn">Free Consultation</a>
+</div>
+</section>
+
+<section class="section" id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Income Tax Return Filing</h3>
+<p>Accurate and timely return filing for salaried and business clients.</p>
+</div>
+
+<div class="card">
+<h3>GST Registration</h3>
+<p>Fast GST registration and compliance services.</p>
+</div>
+
+<div class="card">
+<h3>GST Return Filing</h3>
+<p>Monthly, quarterly and annual GST returns.</p>
+</div>
+
+<div class="card">
+<h3>Tax Planning</h3>
+<p>Maximize tax savings with professional guidance.</p>
+</div>
+
+<div class="card">
+<h3>TDS Compliance</h3>
+<p>TDS filing, corrections and compliance support.</p>
+</div>
+
+<div class="card">
+<h3>Business Registration</h3>
+<p>Proprietorship, Partnership, LLP and Company registrations.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="stats">
+
+<div class="stat-box">
+<h2>500+</h2>
+<p>Returns Filed</p>
+</div>
+
+<div class="stat-box">
+<h2>300+</h2>
+<p>Happy Clients</p>
+</div>
+
+<div class="stat-box">
+<h2>5+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-box">
+<h2>100%</h2>
+<p>Secure Process</p>
+</div>
+
+</div>
+</section>
+
+<section class="section about" id="about">
+
+<div>
+<img src="https://images.unsplash.com/photo-1556157382-97eda2f9e2bf" alt="Tax Consultant">
+</div>
+
+<div>
+<h2>About Us</h2>
+<br>
+<p>
+We provide professional taxation, GST and compliance services throughout India.
+Our mission is to simplify tax filing and help individuals and businesses stay compliant.
+</p>
+</div>
+
+</section>
+
+<section class="section" id="blog">
+
+<h2 class="section-title">Latest Tax Insights</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Tax Saving Tips</h3>
+<p>Learn smart ways to reduce tax liability legally.</p>
+</div>
+
+<div class="card">
+<h3>GST Updates</h3>
+<p>Stay updated with the latest GST notifications.</p>
+</div>
+
+<div class="card">
+<h3>Income Tax Changes</h3>
+<p>Important changes affecting taxpayers this year.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Get Free Consultation</h2>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="tel" placeholder="Phone Number" required>
+<textarea rows="5" placeholder="Tell Us About Your Requirement"></textarea>
+
+<button class="btn">Submit</button>
+</form>
+
+</section>
+
+<footer>
+© 2026 TaxPro India. All Rights Reserved.
+</footer>
+
+</body>
+</html>
